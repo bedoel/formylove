@@ -339,6 +339,22 @@
 
     <div class="bubble-container" id="bubble-container"></div>
 
+    <audio id="bg-music" autoplay loop="true">
+      <source src="../music/song.mp3" type="audio/mpeg" />
+    </audio>
+    <script>
+      const audio = document.getElementById("bg-music");
+
+      window.addEventListener("beforeunload", () => {
+        localStorage.setItem("audioTime", audio.currentTime);
+      });
+
+      window.addEventListener("load", () => {
+        const time = localStorage.getItem("audioTime");
+        if (time) audio.currentTime = parseFloat(time);
+      });
+    </script>
+
     <script src="js/bubble.js"></script>
 
     <script>
@@ -412,21 +428,6 @@
         });
 
       cake.addEventListener("click", startCelebration);
-    </script>
-    <audio id="bg-music" autoplay loop="true">
-      <source src="music/song.mp3" type="audio/mpeg" />
-    </audio>
-    <script>
-      const audio = document.getElementById("bg-music");
-
-      window.addEventListener("beforeunload", () => {
-        localStorage.setItem("audioTime", audio.currentTime);
-      });
-
-      window.addEventListener("load", () => {
-        const time = localStorage.getItem("audioTime");
-        if (time) audio.currentTime = parseFloat(time);
-      });
     </script>
   </body>
 </html>
