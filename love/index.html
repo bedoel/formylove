@@ -49,21 +49,27 @@
     <script src="bubble.js"></script>
     <script src="main.js"></script>
 
-    <audio id="bg-music" autoplay loop="true">
+    <audio id="bg-music" autoplay loop>
       <source src="../music/song.mp3" type="audio/mpeg" />
     </audio>
+
     <script>
       const audio = document.getElementById("bg-music");
 
+      // Setelah metadata audio siap, atur currentTime
+      audio.addEventListener("loadedmetadata", () => {
+        const savedTime = localStorage.getItem("audioTime");
+        if (savedTime) {
+          audio.currentTime = parseFloat(savedTime);
+        }
+      });
+
+      // Update posisi saat pindah halaman
       window.addEventListener("beforeunload", () => {
         localStorage.setItem("audioTime", audio.currentTime);
       });
-
-      window.addEventListener("load", () => {
-        const time = localStorage.getItem("audioTime");
-        if (time) audio.currentTime = parseFloat(time);
-      });
-
+    </script>
+    <script>
       const nextPageBtn = document.getElementById("nextPageBtn");
       nextPageBtn.addEventListener("click", () => {
         window.location.href = "../final"; // Change this URL to the actual next page

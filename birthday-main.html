@@ -1058,8 +1058,19 @@
         }, 3000);
       });
     </script>
-    <audio id="bg-music" autoplay loop="true">
+    <audio id="bg-music" autoplay loop>
       <source src="music/song.mp3" type="audio/mpeg" />
     </audio>
+
+    <script>
+      const audio = document.getElementById("bg-music");
+
+      // Simpan posisi saat halaman ditutup atau reload
+      window.addEventListener("beforeunload", () => {
+        localStorage.setItem("audioTime", audio.currentTime);
+      });
+
+      // Tidak perlu set currentTime — biarkan mulai dari awal
+    </script>
   </body>
 </html>
