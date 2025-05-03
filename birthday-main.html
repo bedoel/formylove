@@ -311,7 +311,7 @@
       <button class="celebrate-button" id="celebrateBtn">
         Tap Here for More Love
       </button>
-      <button class="next-page-button" id="nextPageBtn">Main Game</button>
+      <button class="next-page-button" id="nextPageBtn">Make a Wish</button>
     </div>
 
     <script>
@@ -1027,7 +1027,7 @@
 
           const nextPageBtn = document.getElementById("nextPageBtn");
           nextPageBtn.addEventListener("click", () => {
-            window.location.href = "game/"; // Change this URL to the actual next page
+            window.location.href = "cake.html"; // Change this URL to the actual next page
           });
 
           gsap.to(nextPageBtn, {
@@ -1061,17 +1061,5 @@
     <audio id="bg-music" autoplay loop="true">
       <source src="music/song.mp3" type="audio/mpeg" />
     </audio>
-    <script>
-      const audio = document.getElementById("bg-music");
-
-      window.addEventListener("beforeunload", () => {
-        localStorage.setItem("audioTime", audio.currentTime);
-      });
-
-      window.addEventListener("load", () => {
-        const time = localStorage.getItem("audioTime");
-        if (time) audio.currentTime = parseFloat(time);
-      });
-    </script>
   </body>
 </html>

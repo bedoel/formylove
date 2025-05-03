@@ -333,7 +333,7 @@
         </div>
       </div>
       <button class="next-page-button">
-        Semoga Permintaan kamu dikabulkan ya sayanggg❤️ :)
+        Semoga Permintaan kamu dikabulkan ya sayanggg❤️
       </button>
     </div>
 
@@ -408,7 +408,7 @@
         .querySelector(".next-page-button")
         .addEventListener("click", () => {
           // You can replace this with your actual next page URL
-          window.location.href = "birthday-main.html";
+          window.location.href = "game/";
         });
 
       cake.addEventListener("click", startCelebration);
@@ -416,5 +416,17 @@
     <audio id="bg-music" autoplay loop="true">
       <source src="music/song.mp3" type="audio/mpeg" />
     </audio>
+    <script>
+      const audio = document.getElementById("bg-music");
+
+      window.addEventListener("beforeunload", () => {
+        localStorage.setItem("audioTime", audio.currentTime);
+      });
+
+      window.addEventListener("load", () => {
+        const time = localStorage.getItem("audioTime");
+        if (time) audio.currentTime = parseFloat(time);
+      });
+    </script>
   </body>
 </html>
