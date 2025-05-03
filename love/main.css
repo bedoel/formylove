@@ -18,15 +18,21 @@
     display: -ms-flexbox;
     display: flex;
     font-family: "Pacifico", sans-serif;
-    background: #ee9ca7;
-    background: -webkit-linear-gradient(top left, #ee9ca7 0%, #ee9ca7 100%);
-    background: linear-gradient(to bottom right, #ee9ca7 0%, #ee9ca7 100%);
+    background-color: #ee9ca7;
+        background-image: linear-gradient(
+            to right,
+            #ffc0cb 1px,
+            transparent 1px
+          ),
+          linear-gradient(to bottom, #ffc0cb 1px, transparent 1px);
+        background-size: 40px 40px;
     -webkit-perspective: 1000px;
             perspective: 1000px;
     -webkit-transform-style: preserve-3d;
             transform-style: preserve-3d;
   }
-  
+
+
   #drag-container, #spin-container {
     position: relative;
     display: -webkit-box;
@@ -164,177 +170,6 @@ p {
     
 }
 
-.bg-bubbles {
-  position: absolute;
-  margin: 0;
-  padding: 0;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
-}
-
-.bg-bubbles li {
-  position: absolute;
-  list-style: none;
-  display: block;
-  width: 40px;
-  height: 40px;
-  bottom: -160px;
-  -webkit-animation: square 30s infinite;
-  animation: square 30s infinite;
-  -webkit-transition-timing-function: linear;
-  transition-timing-function: linear;
-}
-
-.bg-bubbles li:nth-child(1) {
-  left: 10%;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.bg-bubbles li:nth-child(2) {
-  left: 20%;
-  width: 80px;
-  height: 80px;
-  -webkit-animation-delay: 2s;
-  animation-delay: 2s;
-  -webkit-animation-duration: 17s;
-  animation-duration: 17s;
-  background-image: url(img/bb2.png);
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-position: center;
-}
-
-.bg-bubbles li:nth-child(3) {
-  left: 25%;
-  -webkit-animation-delay: 4s;
-  animation-delay: 4s;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.bg-bubbles li:nth-child(4) {
-  left: 40%;
-  width: 60px;
-  height: 60px;
-  -webkit-animation-duration: 22s;
-  animation-duration: 22s;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.bg-bubbles li:nth-child(5) {
-  left: 70%;
-  background-image: url(img/bb2.png);
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-position: center;
-}
-
-.bg-bubbles li:nth-child(6) {
-  left: 80%;
-  width: 120px;
-  height: 120px;
-  -webkit-animation-delay: 3s;
-  animation-delay: 3s;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.bg-bubbles li:nth-child(7) {
-  left: 32%;
-  width: 160px;
-  height: 160px;
-  -webkit-animation-delay: 7s;
-  animation-delay: 7s;
-  background-image: url(img/bb2.png);
-  background-repeat: no-repeat;
-  background-size: contain; 
-  background-position: center;
-}
-
-.bg-bubbles li:nth-child(8) {
-  left: 55%;
-  width: 20px;
-  height: 20px;
-  -webkit-animation-delay: 15s;
-  animation-delay: 15s;
-  -webkit-animation-duration: 40s;
-  animation-duration: 40s;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-.bg-bubbles li:nth-child(11) {
-  left: 80%;
-  width: 20px;
-  height: 20px;
-  -webkit-animation-delay: 15s;
-  animation-delay: 15s;
-  -webkit-animation-duration: 40s;
-  animation-duration: 40s;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-.bg-bubbles li:nth-child(12) {
-  left: 25%;
-  width: 20px;
-  height: 20px;
-  -webkit-animation-delay: 15s;
-  animation-delay: 15s;
-  -webkit-animation-duration: 40s;
-  animation-duration: 40s;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-.bg-bubbles li:nth-child(13) {
-  left: 40%;
-  width: 20px;
-  height: 20px;
-  -webkit-animation-delay: 15s;
-  animation-delay: 15s;
-  -webkit-animation-duration: 40s;
-  animation-duration: 40s;
-  background-image: url(img/bb1.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.bg-bubbles li:nth-child(9) {
-  left: 25%;
-  width: 10px;
-  height: 10px;
-  -webkit-animation-delay: 2s;
-  animation-delay: 2s;
-  -webkit-animation-duration: 40s;
-  animation-duration: 40s;
-  background-image: url(img/bb2.png);
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-position: center;
-}
-
-.bg-bubbles li:nth-child(10) {
-  left: 90%;
-  width: 160px;
-  height: 160px;
-  -webkit-animation-delay: 11s;
-  animation-delay: 11s;
-  background-image: url(img/bb2.png);
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-position: center;
-}
-
 .next-page-button {
   position: fixed;
   bottom: 10px;
@@ -354,7 +189,7 @@ p {
               inset 0 0 10px rgba(255, 255, 255, 0.3);
   overflow: hidden;
   transition: all 0.3s ease;
-  z-index: 20;
+  z-index: 100;
 }
 .next-page-button:hover {
   transform: scale(1.05);
@@ -367,25 +202,52 @@ p {
   transform: scale(0.98);
 }
 
-@-webkit-keyframes square {
+.bubble-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.bubble {
+  position: absolute;
+  bottom: -100px;
+  animation-name: rise;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  opacity: 0.9;
+  display: inline-block;
+}
+
+.content {
+  display: inline-block;
+  animation-name: spin;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes rise {
   0% {
-    -webkit-transform: translateY(0);
-    transform: translateY(0);
+    transform: translateY(-125vh) scale(1);
+    opacity: 0;
+  }
+  50% {
+    transform: translateY(-60vh) scale(1.2);
+    opacity: 0.5;
   }
   100% {
-    -webkit-transform: translateY(-900px) rotate(600deg);
-    transform: translateY(-900px) rotate(600deg);
+    transform: translateY(0) scale(0.9);
+    opacity: 0;
   }
 }
 
-@keyframes square {
+@keyframes spin {
   0% {
-    -webkit-transform: translateY(0);
-    transform: translateY(0);
+    transform: rotate(0deg);
   }
   100% {
-    -webkit-transform: translateY(-900px) rotate(600deg);
-    transform: translateY(-900px) rotate(600deg);
+    transform: rotate(360deg);
   }
 }
 

@@ -17,7 +17,7 @@
       rel="stylesheet"
     />
   </head>
-  <body>
+  <body id="wrapper">
     <div id="drag-container">
       <div id="spin-container">
         <img src="./img/1.jpg" alt="" />
@@ -40,56 +40,13 @@
         <canvas id="canvas"></canvas>
     </div> -->
 
-    <ul class="bg-bubbles">
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
-    </ul>
-
-    <div class="bubbles">
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="bubble"></div>
-      <div class="addphoto"></div>
-    </div>
-
-    <div class="photoshow" style="z-index: 200">
-      <img class="imgview" />
-      <p></p>
-    </div>
-
     <button class="next-page-button" id="nextPageBtn">
       Lanjut ke halaman akhir
     </button>
 
-    <script src="js/jquery.js"></script>
+    <div class="bubble-container" id="bubble-container"></div>
+
+    <script src="bubble.js"></script>
     <script src="main.js"></script>
 
     <audio id="bg-music" autoplay loop="true">
