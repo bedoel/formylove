@@ -1,6 +1,6 @@
 const container = document.getElementById('bubble-container');
 const bubbleCount = 30;
-const emojis = ['🐨', '❤️'];
+const emojis = ['🐰', '🌸'];
 
 for (let i = 0; i < bubbleCount; i++) {
   const bubble = document.createElement('span');
